@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NeoPark</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Fonte -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ELEMENTOS DECORATIVOS -->
+  <div class="blur blur1"></div>
+  <div class="blur blur2"></div>
+
+  <main class="container">
+
+    <!-- TOPO -->
+    <header class="header">
+
+      <div class="logo">
+
+        <div class="logo-icon">
+          P
+        </div>
+
+        <div>
+          <h2>ParkMetro</h2>
+          <span>Parquímetro Inteligente</span>
+        </div>
+
+      </div>
+
+      <div class="status">
+
+        <div class="status-dot"></div>
+
+        Sistema online
+
+      </div>
+
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+      <h1>
+        Controle seu tempo <br>
+        de estacionamento.
+      </h1>
+
+      <p>
+        Sistema moderno para calcular permanência e troco
+        automaticamente utilizando JavaScript e POO.
+      </p>
+
+    </section>
+
+    <!-- CARD PRINCIPAL -->
+    <section class="card">
+
+      <div class="plans">
+
+        <div class="plan">
+          <span>30 min</span>
+          <strong>R$ 1,00</strong>
+        </div>
+
+        <div class="plan">
+          <span>60 min</span>
+          <strong>R$ 1,75</strong>
+        </div>
+
+        <div class="plan active">
+          <span>120 min</span>
+          <strong>R$ 3,00</strong>
+        </div>
+
+      </div>
+
+      <!-- INPUT -->
+      <div class="input-area">
+
+        <label>
+          Valor inserido
+        </label>
+
+        <div class="input-box">
+
+          <span>R$</span>
+
+          <input
+            type="number"
+            id="valor"
+            placeholder="0,00"
+            step="0.01"
+          >
+
+        </div>
+
+      </div>
+
+      <!-- BOTÃO -->
+      <button id="calcular">
+        Calcular permanência
+      </button>
+
+      <!-- RESULTADO -->
+      <div id="resultado">
+
+        <h3>Aguardando valor</h3>
+
+        <p>
+          Digite um valor para calcular o tempo liberado.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- INFO CARDS -->
+    <section class="infos">
+
+      <div class="info-card">
+        <h3>POO</h3>
+        <p>Estrutura orientada a objetos</p>
+      </div>
+
+      <div class="info-card">
+        <h3>Responsivo</h3>
+        <p>Funciona em desktop e mobile</p>
+      </div>
+
+      <div class="info-card">
+        <h3>Tempo Máximo</h3>
+        <p>120 minutos permitidos</p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="scripts.js"></script>
+
+</body>
+</html>
